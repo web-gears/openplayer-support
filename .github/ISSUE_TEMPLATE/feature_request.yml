@@ -1,0 +1,30 @@
+name: Feature Request
+description: Suggest an improvement or new capability for OpenPlayer
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Target Platform
+      options:
+        - All Platforms
+        - Android Phone / Tablet
+        - Android Auto / Android Automotive OS
+        - iOS / CarPlay
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Use Case
+      description: What workflow or frustration does this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Behavior
+      description: How would you like it to work?
+    validations:
+      required: true

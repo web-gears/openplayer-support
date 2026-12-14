@@ -1,0 +1,58 @@
+name: Bug Report
+description: Report a crash, playback issue, or UI bug in OpenPlayer
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting an issue! Please **never** include your server URL, password, or access token.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Android Phone / Tablet
+        - Android Auto (projection)
+        - Android Automotive OS (built-in car system)
+        - iOS / iPadOS
+        - Apple CarPlay
+    validations:
+      required: true
+  - type: input
+    id: app_version
+    attributes:
+      label: App Version
+      placeholder: e.g. 1.0.13 (1030)
+    validations:
+      required: true
+  - type: dropdown
+    id: server_type
+    attributes:
+      label: Music Server
+      options:
+        - Jellyfin
+        - Navidrome / OpenSubsonic
+        - Demo / Offline
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device / Head Unit & OS Version
+      placeholder: e.g. Pixel 8 (Android 15) or Polestar 2 (AAOS 12)
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Clear description of the bug and what you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Open ...
+        2. Tap ...
+        3. Observe ...
